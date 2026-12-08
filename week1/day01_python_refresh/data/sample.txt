@@ -4,3 +4,14 @@ A large language model, or LLM, is a program that predicts the next piece of tex
 You give the model some text, called a prompt, and the model predicts what comes next.
 It does this one token at a time. A token is a small chunk of text: sometimes a whole
 word, sometimes part of a word, and sometimes just a punctuation mark.@@@shivam@@@shivam@@@shivam@@@shivam
+
+
+A large language model, or LLM, is a program that predicts the next piece of text.
+You give the model some text, called a prompt, and the model predicts what comes next.
+A large language model, or LLM, is a program that predicts the next piece of text.
+You give the model some text, called a prompt, and the model predicts what comes next.
+A large language model, or LLM, is a program that predicts the next piece of text.
+
+You give the model some text, called a prompt, and the model predicts what comes next.
+You give the model some text, called a prompt, and the model predicts what comes next.
+You give the model some text, called a prompt, and the model predicts what comes next.

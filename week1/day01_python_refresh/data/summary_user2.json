@@ -1,0 +1,26 @@
+{
+  "user_id": 2,
+  "post_count": 10,
+  "top_words": [
+    {
+      "word": "qui",
+      "count": 9
+    },
+    {
+      "word": "aut",
+      "count": 9
+    },
+    {
+      "word": "voluptas",
+      "count": 9
+    },
+    {
+      "word": "ea",
+      "count": 6
+    },
+    {
+      "word": "quia",
+      "count": 6
+    }
+  ]
+}

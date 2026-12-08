@@ -1,0 +1,46 @@
+{
+  "user_id": 1,
+  "post_count": 10,
+  "top_words": [
+    {
+      "word": "aut",
+      "count": 11
+    },
+    {
+      "word": "ut",
+      "count": 8
+    },
+    {
+      "word": "qui",
+      "count": 8
+    },
+    {
+      "word": "quis",
+      "count": 7
+    },
+    {
+      "word": "autem",
+      "count": 6
+    },
+    {
+      "word": "sunt",
+      "count": 5
+    },
+    {
+      "word": "quia",
+      "count": 5
+    },
+    {
+      "word": "molestiae",
+      "count": 5
+    },
+    {
+      "word": "ea",
+      "count": 5
+    },
+    {
+      "word": "sed",
+      "count": 5
+    }
+  ]
+}
